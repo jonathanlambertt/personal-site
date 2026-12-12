@@ -12,15 +12,8 @@ export const projects: Project[] = [
     description:
       "Social movie logging app. Rate, log, and share your movie taste with friends.",
     subDescription: "React Native · Supabase",
-    href: "https://github.com/jonathanlambertt/movie-log",
-    image: "/images/cinebook-thumbnail-v2.png",
-  },
-  {
-    name: "Strivvy",
-    description: "Link sharing app. Like and share links with friends.",
-    subDescription: "React Native · Django",
-    href: "https://github.com/jonathanlambertt/strivvy-frontend/tree/main",
-    image: "/images/strivvy-thumbnail-v2.png",
+    href: "https://github.com/jonathanlambertt/cinebook",
+    image: "/images/cinebook-thumbnail.png",
   },
   {
     name: "Tabletop.sh",
