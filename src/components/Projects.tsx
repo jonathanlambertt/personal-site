@@ -49,7 +49,7 @@ export function Projects() {
                 {project.description}
               </p>
               {project.subDescription && (
-                <p className="mt-1 text-base text-gray-400">
+                <p className="mt-1 text-lg text-gray-400">
                   {project.subDescription}
                 </p>
               )}
