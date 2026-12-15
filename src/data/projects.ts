@@ -26,7 +26,7 @@ export const projects: Project[] = [
     name: "PicturePool",
     description:
       "Group photo sharing tool. Built during my time at Stanford University.",
-    subDescription: "HTML/CSS · Python",
+    subDescription: "HTML · CSS",
     href: "https://github.com/lab-w/Snapool",
     image: null,
   },
