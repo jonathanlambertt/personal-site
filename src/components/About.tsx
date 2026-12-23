@@ -9,7 +9,7 @@ export function About() {
           <h1>Hello!</h1>
           <div className="mt-6 max-w-2xl space-y-4">
             <p>
-              When I'm not building you'll find me playing games, studying
+              When I'm not building you'll find me playing board games, studying
               Japanese, or reading about computer history.
             </p>
           </div>

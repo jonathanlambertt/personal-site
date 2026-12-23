@@ -10,9 +10,9 @@ export const projects: Project[] = [
   {
     name: "Cinebook",
     description:
-      "Social movie logging app. Rate, log, and share your movie taste with friends.",
+      "Social movie logging app. Rate, log, and share your movie taste with friends. Available on iOS.",
     subDescription: "React Native · Supabase",
-    href: "https://github.com/jonathanlambertt/cinebook",
+    href: "https://cinebook.app/",
     image: "/images/cinebook-thumbnail.png",
   },
   {
@@ -26,7 +26,7 @@ export const projects: Project[] = [
     name: "PicturePool",
     description:
       "Group photo sharing tool. Built during my time at Stanford University.",
-    subDescription: "HTML/CSS · Python",
+    subDescription: "HTML · CSS",
     href: "https://github.com/lab-w/Snapool",
     image: null,
   },
